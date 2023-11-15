@@ -7,7 +7,7 @@ import { fallback } from "../../../ErrorBoundary";
 import styled from "@emotion/styled";
 import { CardBase } from "../../../../Cards/CardBase";
 import { Row } from "../../../Row";
-import { VolumeControls } from "../../../../Cards/MediaPlayerCard/VolumeControls.tsx";
+import { VolumeControls } from "../../../../Cards/MediaPlayerCard/VolumeControls";
 import { StyledFab } from "../../../../Cards/MediaPlayerCard";
 import { capitalize, groupBy } from "lodash";
 import { useCallback, useMemo, useState } from "react";

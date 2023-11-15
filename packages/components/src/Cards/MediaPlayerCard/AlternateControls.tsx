@@ -1,6 +1,6 @@
 import { Row, RowProps } from "@components";
 import { EntityName, FilterByDomain, isUnavailableState, OFF, supportsFeatureFromAttributes, useEntity, useService } from "@hakit/core";
-import { StyledFab } from "./index.tsx";
+import { StyledFab } from "./index";
 import styled from "@emotion/styled";
 import { DEFAULT_FAB_SIZE } from "./shared.ts";
 
