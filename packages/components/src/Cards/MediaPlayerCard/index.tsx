@@ -11,13 +11,13 @@ import styled from "@emotion/styled";
 import { Marquee } from "./Marquee";
 import type { MarqueeProps } from "./Marquee";
 import { useThrottledCallback } from "use-debounce";
-import { VolumeControls } from "./VolumeControls.tsx";
-import { Thumbnail } from "./Thumbnail.tsx";
-import { Clock } from "./Clock.tsx";
-import { PlaybackControls } from "./PlaybackControls.tsx";
-import { ProgressBar } from "./ProgressBar.tsx";
-import { AlternateControls } from "./AlternateControls.tsx";
-import { DEFAULT_FAB_SIZE, Layout, VolumeLayout } from "./shared.ts";
+import { VolumeControls } from "./VolumeControls";
+import { Thumbnail } from "./Thumbnail";
+import { Clock } from "./Clock";
+import { PlaybackControls } from "./PlaybackControls";
+import { ProgressBar } from "./ProgressBar";
+import { AlternateControls } from "./AlternateControls";
+import { DEFAULT_FAB_SIZE, Layout, VolumeLayout } from "./shared";
 
 const MediaPlayerWrapper = styled(CardBase)<
   CardBaseProps<"div", FilterByDomain<EntityName, "media_player">> & {
