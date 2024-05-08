@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import styled from "@emotion/styled";
 import { Row, Column, fallback, CardBase, CardBaseProps, mq, type AvailableQueries } from "@components";
 import { motion, AnimatePresence } from "framer-motion";
@@ -105,6 +105,13 @@ function _Group({
     justifyContent,
     alignItems,
   };
+
+  useEffect(() => {
+    setCollapsed(collapsed);
+  }, [collapsed]);
+
+  console.log({ collapsed, _collapsed });
+
   return (
     <StyledGroup
       onlyFunctionality
