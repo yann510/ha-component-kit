@@ -282,14 +282,6 @@ export interface VacuumEntityAttributes extends HassEntityAttributeBase {
   fan_speed?: any;
   [key: string]: any;
 }
-export interface ValveEntity extends HassEntityBase {
-  attributes: ValveEntityAttributes;
-}
-
-export interface ValveEntityAttributes extends HassEntityAttributeBase {
-  current_position?: number;
-  position?: number;
-}
 export type WaterHeaterEntity = HassEntityBase & {
   attributes: HassEntityAttributeBase & {
     target_temp_step?: number;

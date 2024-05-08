@@ -3,7 +3,7 @@ import { useState, useEffect, useMemo, ReactNode, ReactElement, Children, isVali
 import { useWeather, useHass, isUnavailableState, getSupportedForecastTypes, getIconByEntity } from "@hakit/core";
 import type { FilterByDomain, ModernForecastType, EntityName } from "@hakit/core";
 import { Icon } from "@iconify/react";
-import { capitalize } from "lodash";
+import { capitalize, round } from "lodash";
 import {
   Row,
   Column,
@@ -214,9 +214,9 @@ function _WeatherCard({
                   {title || friendly_name}
                 </Title>
                 <SubTitle className="sub-title">
-                  {temperature}
+                  {temperature ? round(temperature, 1) : temperature}
                   {temperatureSuffix || unit}, {capitalize(weather.state)}
-                  {feelsLike ? `, Feels like: ${feelsLike}${temperatureSuffix || unit}` : ""}
+                  {feelsLike ? `, Feels like: ${round(feelsLike, 1)}${temperatureSuffix || unit}` : ""}
                 </SubTitle>
               </Column>
             </Row>
